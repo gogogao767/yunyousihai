@@ -4,13 +4,95 @@
   <a href="https://xn--9kqx5revt9va.com/"><strong>云游四海.com</strong></a> &nbsp;·&nbsp; <a href="https://xn--9kqx5revt9va.com/#apps">客户端</a> &nbsp;·&nbsp; <a href="https://fast.yunyousihaijichang.top/#/dashboard?from=home">会员中心</a> &nbsp;·&nbsp; <a href="https://xn--9kqx5revt9va.com/#help">帮助</a>
 </p>
 
-## 新用户免费试用 3 天
+## 云游四海官方文档与服务中心
 
-[注册账号](https://fast.yunyousihaijichang.top/#/register)后，在「购买订阅」里绑定 Telegram 小助手，即可领取 **10 GB** 试用流量。限 1 台设备，领取后 72 小时内有效。[查看领取步骤 →](https://xn--9kqx5revt9va.com/#trial)
+第一次使用，先在[会员中心](https://fast.yunyousihaijichang.top/#/dashboard?from=home)确认「我的订阅」里有可用流量，再为设备[下载客户端](https://xn--9kqx5revt9va.com/#apps)。已经有订阅的用户可以直接导入，无需重复购买。
+
+**新用户试用**　[注册账号](https://fast.yunyousihaijichang.top/#/register)后，在「购买订阅」中绑定 Telegram 小助手即可领取。试用共 **10 GB**，限 1 台设备，领取后 72 小时内有效。[查看领取步骤 →](https://xn--9kqx5revt9va.com/#trial)
+
+### 在设备上使用
+
+打开会员中心的「客户端下载与一键导入」。如果有多份订阅，先核对「当前订阅」，再展开对应的教程。
+
+<details>
+<summary><strong>Windows · Clash Verge Rev</strong></summary>
+
+1. 在下载页选择 Windows，安装并打开 Clash Verge Rev。
+2. 回到会员中心，点「一键导入」。如果浏览器没有唤起客户端，点「复制订阅链接」，在客户端的「订阅」页粘贴并导入。
+3. 确认新订阅已选中，在「代理」中选择线路，打开「系统代理」。浏览器能正常访问需要使用的网页后，再测试常用应用。
+
+</details>
+
+<details>
+<summary><strong>macOS · Clash Verge Rev</strong></summary>
+
+1. 打开苹果菜单中的「关于本机」，根据芯片选择 Apple 芯片版或 Intel 版。打开下载的 DMG，把客户端拖入「应用程序」。
+2. 启动客户端，在会员中心导入订阅。手动导入时，将复制的链接粘贴到客户端「订阅」页。
+3. 在「代理」中选择线路，打开「系统代理」。若线路列表为空，先回到「订阅」确认导入的是当前可用的订阅。
+
+</details>
+
+<details>
+<summary><strong>iPhone 和 iPad · Hiddify</strong></summary>
+
+1. 在官网选择 iOS / iPad，前往 App Store 安装 Hiddify。应用是否可用取决于所在地区。
+2. 在 Safari 打开会员中心，复制订阅链接。切换到 Hiddify，点击添加配置，选择从剪贴板导入。
+3. 选中刚添加的配置并连接，按系统提示确认本人发起的 VPN 配置请求。若导入后列表为空，重新复制完整链接再试。
+
+</details>
+
+<details>
+<summary><strong>Android · FlClash</strong></summary>
+
+1. 在官网下载页确认设备架构适配后，安装并打开 FlClash。
+2. 在会员中心复制订阅链接。回到客户端的配置页，点添加，选择链接导入，粘贴后保存。
+3. 选中配置和线路，回到首页启动连接。首次使用时，核对系统提示中的应用名称后再确认连接。
+
+</details>
+
+<details>
+<summary><strong>Linux 桌面 · Hiddify</strong></summary>
+
+1. 在官网下载页选择 Linux，进入 Hiddify 官方发布页，按发行版和处理器架构选择安装包。
+2. 打开 Hiddify，添加配置，粘贴从会员中心复制的订阅地址。
+3. 选择线路并连接。若浏览器仍不能访问页面，查看系统网络设置与应用自身的代理设置是否一致。
+
+</details>
+
+## 线路与连接排查
 
 <a href="https://xn--9kqx5revt9va.com/#routes"><img src="./regions.png" width="100%" alt="查看线路地图 · 香港、日本、洛杉矶"></a>
 
-在[线路地图](https://xn--9kqx5revt9va.com/#routes)上查看香港、日本和洛杉矶的线路。建议在常用的 Wi-Fi 和移动网络下各试一次。
+可以在[线路地图](https://xn--9kqx5revt9va.com/#routes)查看香港、日本和洛杉矶的线路。测试时先固定设备和网络，每次只换一条线路。
+
+<details>
+<summary><strong>怎样比较延迟？出现 Timeout 怎么办？</strong></summary>
+
+- 在同一客户端使用相同的测试地址，依次对每条线路测三次。把结果从小到大排列，取中间值。例如 82、240、89 毫秒的中间值是 **89 毫秒**。
+- 单独记录超时次数。如果三次中有两次超时，就算另一次很快，也建议先换线。延迟只反映响应速度，下载或视频表现还要用实际应用确认。
+- 只有一条线路超时，先换同地区的另一条。全部超时，先断开客户端，确认设备本身能上网，再检查订阅是否到期、流量是否用完。
+- 在同一设备上分别用 Wi-Fi 和移动网络复测。如需反馈，请记录网络类型、线路名称、具体时间和错误提示。
+
+</details>
+
+<details>
+<summary><strong>订阅已更新，为什么还看到旧线路或旧额度？</strong></summary>
+
+1. 登录[我的订阅](https://fast.yunyousihaijichang.top/#/subscriptions)，确认套餐名称、到期时间和剩余流量。多份订阅的用量要分别查看。
+2. 打开客户端的「订阅」或「配置」，找到对应条目，点击更新或刷新。这里更新的是线路和订阅信息，不会重置已用流量。
+3. 若客户端仍显示旧值，回到会员中心，核对选择的订阅后重新导入。先保留原配置，等新配置可以正常连接后再整理。
+4. 如果会员中心显示的额度本身有误，请通过工单反馈，无需重新购买。
+
+</details>
+
+<details>
+<summary><strong>导入失败、支付后没看到订阅，如何处理？</strong></summary>
+
+- **导入失败**　请复制「订阅链接」，不要复制浏览器地址栏的网页地址。若一键导入无响应，可改用客户端内的手动导入。
+- **已付款但看不到订阅**　先确认登录账号与下单账号一致，再查看「我的订单」和「我的订阅」。如已扣款仍未开通，请提交工单，避免重复付款。
+- **需要帮助**　在[帮助中心](https://xn--9kqx5revt9va.com/#help)查看常见问题，或通过[会员工单](https://fast.yunyousihaijichang.top/#/tickets)说明情况。请勿在公开讨论中发布订单信息、订阅链接或二维码。
+
+</details>
 
 ## 月付套餐，¥8.80 起
 
@@ -37,12 +119,6 @@
 
 </details>
 
-## 在你的设备上使用
-
-支持 Windows、macOS、Android、iOS / iPadOS 和 Linux。[下载客户端](https://xn--9kqx5revt9va.com/#apps)后，打开[会员中心](https://fast.yunyousihaijichang.top/#/dashboard?from=home)，选择设备并导入订阅。
-
-如果遇到连接或订单问题，请[提交工单](https://fast.yunyousihaijichang.top/#/tickets)。请勿在公开页面分享订阅链接、二维码或订单信息。
-
 ---
 
-<p align="center">收藏本页，随时找回官网　<a href="https://xn--9kqx5revt9va.com/"><strong>云游四海.com ↗</strong></a></p>
+<p align="center">收藏本页，随时查阅使用指南　<a href="https://xn--9kqx5revt9va.com/"><strong>云游四海.com ↗</strong></a></p>
