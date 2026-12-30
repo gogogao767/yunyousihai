@@ -4,15 +4,17 @@
   <a href="https://xn--9kqx5revt9va.com/"><strong>云游四海.com</strong></a> &nbsp;·&nbsp; <a href="https://xn--9kqx5revt9va.com/#apps">客户端</a> &nbsp;·&nbsp; <a href="https://fast.yunyousihaijichang.top/#/dashboard?from=home">会员中心</a> &nbsp;·&nbsp; <a href="https://xn--9kqx5revt9va.com/#help">帮助</a>
 </p>
 
-## 云游四海官方文档与服务中心
+## 云游四海机场使用指南
 
-第一次使用，先在[会员中心](https://fast.yunyousihaijichang.top/#/dashboard?from=home)确认「我的订阅」里有可用流量，再为设备[下载客户端](https://xn--9kqx5revt9va.com/#apps)。已经有订阅的用户可以直接导入，无需重复购买。
+云游四海提供香港、日本和洛杉矶等地区的网络加速线路。轻享版[每月 ¥8.80](https://xn--9kqx5revt9va.com/#plans)，含 **150 GB** 流量，最多 **5 台设备**同时在线。
 
-**新用户试用**　[注册账号](https://fast.yunyousihaijichang.top/#/register)后，在「购买订阅」中绑定 Telegram 小助手即可领取。试用共 **10 GB**，限 1 台设备，领取后 72 小时内有效。[查看领取步骤 →](https://xn--9kqx5revt9va.com/#trial)
+**已有订阅**　登录[会员中心](https://fast.yunyousihaijichang.top/#/dashboard?from=home)，选择要导入的订阅。Windows 和 macOS 可用 Clash Verge Rev，Android 可用 FlClash。iPhone 和 iPad 用户可用 Hiddify 导入订阅，首次连接时按系统提示添加 VPN 配置。
 
-### 在设备上使用
+**免费试用 3 天**　[注册账号](https://fast.yunyousihaijichang.top/#/register)后，在「购买订阅」中绑定 Telegram 小助手即可领取。试用共 **10 GB**，限 1 台设备，领取后 72 小时内有效。[查看领取步骤 →](https://xn--9kqx5revt9va.com/#trial)
 
-打开会员中心的「客户端下载与一键导入」。如果有多份订阅，先核对「当前订阅」，再展开对应的教程。
+### 各平台客户端下载与订阅导入
+
+在会员中心找到「客户端下载与一键导入」，展开下方对应设备的教程。
 
 <details>
 <summary><strong>Windows · Clash Verge Rev</strong></summary>
@@ -33,7 +35,7 @@
 </details>
 
 <details>
-<summary><strong>iPhone 和 iPad · Hiddify</strong></summary>
+<summary><strong>iPhone 和 iPad · Hiddify 与 VPN 配置</strong></summary>
 
 1. 在官网选择 iOS / iPad，前往 App Store 安装 Hiddify。应用是否可用取决于所在地区。
 2. 在 Safari 打开会员中心，复制订阅链接。切换到 Hiddify，点击添加配置，选择从剪贴板导入。
@@ -94,7 +96,7 @@
 
 </details>
 
-## 月付套餐，¥8.80 起
+## 套餐价格与流量
 
 | 套餐 | 每月流量 | 同时在线 | 月付 |
 | :--- | ---: | ---: | ---: |
