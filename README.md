@@ -12,7 +12,15 @@
 
 **免费试用 3 天**　[注册账号](https://fast.yunyousihaijichang.top/#/register)后，在「购买订阅」中绑定 Telegram 小助手即可领取。试用共 **10 GB**，限 1 台设备，领取后 72 小时内有效。[查看领取步骤 →](https://xn--9kqx5revt9va.com/#trial)
 
-### 各平台客户端下载与订阅导入
+### 按设备查看图文教程
+
+- **Windows 和 macOS**　[Clash Verge Rev](./clash-verge.md)
+- **Android**　[FlClash](./flclash.md)
+- **iPhone、iPad 和 Linux**　[Hiddify](./hiddify.md)
+
+[六条线路实测](./latency.md)　·　[常见问题排查](./troubleshooting.md)　·　[更新记录](./CHANGELOG.md)
+
+### 快速操作
 
 在会员中心找到「客户端下载与一键导入」，展开下方对应设备的教程。
 
@@ -62,6 +70,8 @@
 </details>
 
 ## 线路与连接排查
+
+[12 月 30 日延迟报告](./latency.md)　香港、日本、洛杉矶各 2 条线路，每条 5 次。可查看全部 30 次实测值和复测方法。
 
 <a href="https://xn--9kqx5revt9va.com/#routes"><img src="./regions.png" width="100%" alt="查看线路地图 · 香港、日本、洛杉矶"></a>
 
@@ -123,4 +133,4 @@
 
 ---
 
-<p align="center">收藏本页，随时查阅使用指南　<a href="https://xn--9kqx5revt9va.com/"><strong>云游四海.com ↗</strong></a></p>
+<p align="center">可点页面上方的 Star 收藏使用指南　<a href="https://xn--9kqx5revt9va.com/"><strong>云游四海.com ↗</strong></a></p>
